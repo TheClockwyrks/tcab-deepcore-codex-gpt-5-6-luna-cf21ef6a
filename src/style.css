@@ -1,0 +1,1 @@
+html,body{margin:0;background:#05070c}body{display:grid;place-items:center;min-height:100vh}canvas{width:min(100vw,1280px);height:auto;display:block;image-rendering:pixelated;box-shadow:0 0 50px #000}

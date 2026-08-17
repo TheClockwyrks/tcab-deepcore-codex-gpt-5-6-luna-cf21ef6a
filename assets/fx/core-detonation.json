@@ -1,0 +1,49 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 160,
+    "height": 160
+  },
+  "durationMs": 900,
+  "fps": 30,
+  "loop": false,
+  "emitters": [
+    {
+      "name": "burst",
+      "shape": "point",
+      "position": [
+        80.0,
+        80.0,
+        0.0
+      ],
+      "extent": {
+        "radius": 1.0,
+        "size": [
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "emission": {
+        "mode": "burst",
+        "count": 24,
+        "atMs": 0.0
+      },
+      "lifetimeMs": 650.0,
+      "lifetimeSpread": 0.0,
+      "speed": 90.0,
+      "speedSpread": 60.0,
+      "direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "coneAngle": 140.0,
+      "seed": 42,
+      "forces": {},
+      "particle": {}
+    }
+  ],
+  "forces": {},
+  "subEmitters": []
+}
